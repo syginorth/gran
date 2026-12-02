@@ -1,29 +1,22 @@
-# Strona 4: Grań
+# Grań
 
-Sklep fikcyjnej marki **Grań**, szwalni odzieży do biegania i chodzenia po górach
-z Nowego Targu. Styl na podstawie `strony/gran/DESIGN.md` (system wzorowany na
-sklepie dużej marki sportowej), ze zmienioną paletą: świerk, mgła i kolory szlaków PTTK.
+Sklep małej szwalni odzieży do biegania i chodzenia po górach z Nowego Targu.
 
-- Strona: `strony/gran/index.html` (jeden plik, bez kroku budowania)
-- Zmiany kolorów: `strony/gran/PALETA.md`
-- Dodatkowo: `404.html`, `polityka-prywatnosci.html`, `og-image.png`, zdjęcia w `img/` (Unsplash)
+**Zobacz na żywo:** https://syginorth.github.io/gran/
 
-Podgląd lokalnie: otwórz `strony/gran/index.html` w przeglądarce.
+## Co jest na stronie
 
-## Dla jakich firm pasuje ten styl
+- Kolekcja na sezon w siatce produktów
+- Wybór produktów według kolorów szlaków
+- Darmowa naprawa szwów i klub stałych klientów
+- Opinie i pytania przed zakupem
 
-Ten DESIGN.md działa najlepiej tam, gdzie produkt dobrze wygląda na zdjęciu,
-jest go kilka do kilkudziesięciu sztuk w ofercie, a marka może mówić jednym
-mocnym hasłem. Fikcyjne propozycje:
+## Technicznie
 
-| Firma | Forma | Co sprzedaje | Dlaczego pasuje |
-|---|---|---|---|
-| **Grań**, Nowy Targ | MŚP, 23 osoby | Odzież górska i biegowa z własnej szwalni | Zdjęcia gór, krótkie serie, siatka produktów |
-| **Szprycha**, Wrocław | JDG | Sklep i serwis rowerowy | Rowery i części na szarym tle, kafle „Szosa / Gravel / Miasto” |
-| **Krawędź**, Kraków | spółka z o.o. | Sklep wspinaczkowy przy ściance | Zdjęcia ze skał, sprzęt jako produkty, karnety jako „klub” |
-| **Ring Praga**, Warszawa | JDG | Klub bokserski z własną odzieżą | Mocne czarno‑białe zdjęcia, merch i karnety |
-| **Fala Chałupy** | JDG sezonowa | Szkoła i wypożyczalnia kitesurfingu | Zdjęcia z wody, kursy jako produkty z ceną |
-| **Podeszwa**, Poznań | JDG | Czyszczenie i renowacja sneakersów | Zdjęcia „przed i po”, usługi w siatce jak produkty |
-| **Bieżnia**, Gdańsk | MŚP | Sklep biegowy z analizą chodu | Buty i odzież, kafle według dystansu |
+Czysty HTML, CSS i JavaScript, bez frameworków i bez kroku budowania. Działa na telefonie i komputerze.
 
-Każda z nich to firma wymyślona na potrzeby portfolio.
+Projekt koncepcyjny: marka, ceny i opinie są wymyślone. Zdjęcia z Unsplash.
+
+---
+
+Blanhar Studio · [syginorth.github.io](https://syginorth.github.io/)
